@@ -2,7 +2,6 @@
 
 [← Back to e-portfolio home](../README.md) · [Unit 3 page](../units/unit-03.md)
 
-*Individual submission, end of Unit 3 · 20% of the module mark · 600 words*
 
 ## The brief in short
 
