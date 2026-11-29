@@ -16,7 +16,7 @@ Songwriters and performers face a growing number of copying disputes, and many n
 
 ### 2. Roles and use cases
 
-![Figure 1: Use case diagram](../units/unit3-fig1-use-case.png)
+<img width="1213" height="980" alt="preview-4" src="https://github.com/user-attachments/assets/4f59d2d0-6382-4994-8366-d21282494413" />
 
 *Figure 1. Use case diagram – roles, permissions and included security functions*
 
@@ -24,7 +24,7 @@ Figure 1 sets out who can do what. Administrator is a generalisation of Rights H
 
 ### 3. Application design
 
-![Figure 2: Class diagram](../units/unit3-fig2-class-diagram.png)
+<img width="1377" height="868" alt="preview-3" src="https://github.com/user-attachments/assets/973bf3e1-2db5-4f10-a9df-9ebfda79091b" />
 
 *Figure 2. Class diagram – application design*
 
@@ -32,7 +32,7 @@ Figure 2 is where the object-oriented principles do most of the work. User and A
 
 ### 4. Database and data structures
 
-![Figure 3: Entity relationship diagram](../units/unit3-fig3-er-diagram.png)
+<img width="400" height="339" alt="thumbnail" src="https://github.com/user-attachments/assets/0d737f5d-2f6e-4dd1-87fd-90d857454d8e" />
 
 *Figure 3. Entity relationship diagram – database design*
 
@@ -40,15 +40,15 @@ The database (Figure 3) is normalised to third normal form. Audio files stay out
 
 ### 5. Data flow
 
-![Figure 4: Sequence diagram](../units/unit3-fig4-sequence-upload.png)
+
+<img width="1476" height="812" alt="preview-2" src="https://github.com/user-attachments/assets/bc5e3948-f179-4ea5-ac64-a281994f27a9" />
+
 
 *Figure 4. Sequence diagram – secure upload data flow*
 
 Figure 4 follows one upload. Authorisation is checked before any processing, reflecting complete mediation and least privilege (Saltzer and Schroeder, 1975). The digest is calculated before encryption, tying integrity to the original work, and AES-256-GCM provides authenticated encryption (Dworkin, 2007).
 
-![Figure 5: Activity diagram](../units/unit3-fig5-activity-modify.png)
-
-*Figure 5. Activity diagram – modify request with access control*
+<img width="1003" height="1204" alt="preview" src="https://github.com/user-attachments/assets/26bd67a8-c3cb-4fd7-9cda-2fb69cd3fcdf" />
 
 Figure 5 shows the edit decision: a non-owner is refused and the attempt logged, addressing broken access control, which OWASP ranks as the top web risk (OWASP Foundation, 2021).
 
